@@ -1,0 +1,10 @@
+{
+  "_comment": "SIMULATED sample steering policy, hand-written to demo the auditor. Not an exported OCI object. IPs are documentation ranges (RFC 5737).",
+  "template": "FAILOVER",
+  "ttl": 30,
+  "health_check_monitor_id": "ocid1.healthchecksmonitor.oc1..simulated",
+  "answers": [
+    {"name": "primary", "rtype": "A", "rdata": "203.0.113.10", "priority": 1},
+    {"name": "secondary", "rtype": "A", "rdata": "203.0.113.20", "priority": 2}
+  ]
+}
